@@ -79,4 +79,16 @@ function stopBgm(){clearInterval(fadeT);if(!bgm.paused)bgm.pause();bgm.volume=0;
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stopBgm()}); // 画面を切ったり別のアプリに移ったら音を止める
 window.addEventListener('pagehide',stopBgm);
 document.fonts&&document.fonts.ready.then(render);window.addEventListener('resize',render);render();
-</script></body></html>
+</script>
+<!-- ここから：アクセス記録（名前などは記録しません） -->
+<script>
+(function () {
+  var COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxkiQJsG9jWUmpk_J9pShc8kWrmDRpuuU3CqloDHScJkyy1qKZJa8aoby2LS65XPjw2/exec';
+  try {
+    var from = new URLSearchParams(location.search).get('from') || 'direct';
+    fetch(COUNTER_URL + '?from=' + encodeURIComponent(from), { mode: 'no-cors', keepalive: true });
+  } catch (e) {}
+})();
+</script>
+<!-- ここまで：アクセス記録 --> 
+</body></html>
